@@ -68,6 +68,8 @@ Future improvements
 - Revision limits and payment terms
 - Tracker for content awaited from the client
 - More project types and fuller Hindi/Hinglish support
+  
+Live demo: https://nothing6423.github.io/BriefReady/
 
  Contribution and license
 Participant: Joy Dias (solo).The plan and deck were prepared with help from Claude and Gemini. No AI runs inside the product.
