@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 d619277ccbe30ed8fc81d7008ff0a56916d10dc3 Joy Dias <dias2008joy@gmail.com> 1798691372 +0530	commit (initial): Set up TypeScript, React and Vite project
+d619277ccbe30ed8fc81d7008ff0a56916d10dc3 1f33b6c59c9004b7effb913315dc8cec61e0ccf5 Joy Dias <dias2008joy@gmail.com> 1798691419 +0530	commit: Add rule engine, brief builder and tests for tricky wording
+1f33b6c59c9004b7effb913315dc8cec61e0ccf5 b021e8c1fd0c7f12ebaf8c341f1d00d2ecaba5e0 Joy Dias <dias2008joy@gmail.com> 1798691591 +0530	commit: Add web interface, safer negation/date/budget rules, docs and built site
+b021e8c1fd0c7f12ebaf8c341f1d00d2ecaba5e0 2ac7e895da03e24cd7e9520faf21d3bb2f29498a Joy Dias <dias2008joy@gmail.com> 1798692251 +0530	commit: Read common typos and Hinglish as unclear, keep unlisted needs, warn on non-requests
